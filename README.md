@@ -167,6 +167,7 @@ This project provides an end-to-end pipeline for preprocessing, augmentation, an
 		(2) SAHI를 통한 슬라이싱 추론(Slicing Inference) 으로 고해상도 영상의 탐지 성능을 향상시켰습니다.
 ![img 1. Traing result1](https://github.com/seirah-yang/LungCa_detection/blob/main/prediction_visual.png)
 ![img 2. Traing result2](https://github.com/seirah-yang/LungCa_detection/blob/main/prediction_result(2).png)
+![img 3. Detection](https://github.com/seirah-yang/LungCa_detection/blob/main/Anormaly_LungcaDetection.png)
     
     3) 결론 
 		(1) Fine-tuned YOLOv12m 모델은 폐 병변 자동 탐지에서 탐지 정확도(mAP50) 90% 이상을 기록하였으며, SAHI 적용을 통해 대형·고해상도 영상의 세밀 탐지 성능을 강화했습니다.
